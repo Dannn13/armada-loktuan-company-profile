@@ -5,17 +5,17 @@ const { fadeInUp, staggerContainer } = require("../styles/animation");
 
 export default function Team() {
   const values = [
-    { title: "Commitment", desc: "Menepati janji, konsisten, andal." },
-    { title: "Integrity", desc: "Jujur, transparan, bertanggung jawab." },
-    { title: "Innovation", desc: "Selalu mencari solusi baru untuk efisiensi." },
-    { title: "Professionalism", desc: "Tim profesional yang mengutamakan kualitas." },
-    { title: "Collaboration", desc: "Kemitraan kuat untuk pertumbuhan bersama." },
+    { title: "Commitment", desc: "Keeping promises, consistent, dependable." },
+    { title: "Integrity", desc: "Be honest, transparent, and responsible." },
+    { title: "Innovation", desc: "Always seeking new solutions for efficiency." },
+    { title: "Professionalism", desc: "A professional team that prioritizes quality." },
+    { title: "Collaboration", desc: "Strong partnerships for mutual growth." },
   ];
   const members = [
-    { src: "/images/team-hm.jpg", name: "H. Musriadi", role: "Commissioner" },
-    { src: "/images/team-mj.jpg", name: "Muhammad Jainuddin", role: "President Director" },
-    { src: "/images/team-fy.jpg", name: "Fuad Yamani", role: "Operation Manager" },
-    { src: "/images/team-ak.jpg", name: "Abdul Aziz Kusuma", role: "Logistic Manager" },
+    { src: "/images/team-1.jpg", name: "H. Musriadi", role: "Commissioner" },
+    { src: "/images/team-2.jpg", name: "Muhammad Jainuddin", role: "President Director" },
+    { src: "/images/team-3.jpg", name: "Fuad Yamani", role: "Operation Manager" },
+    { src: "/images/team-4.jpg", name: "Abdul Aziz Kusuma", role: "Logistic Manager" },
   ];
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, amount: 0.25 });

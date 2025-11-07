@@ -21,11 +21,9 @@ export default function VisionMission() {
         >
           {/* Text */}
           <div className="md:w-1/2 space-y-4">
-            <h2 className="text-4xl font-bold text-[#0b3b5a]">Visi</h2>
+            <h2 className="text-4xl font-bold text-[#0b3b5a]">Vision</h2>
             <p className="text-gray-700 leading-relaxed text-lg">
-              Menjadi perusahaan jasa transportasi dan logistik terkemuka yang
-              berkomitmen untuk memberikan pelayanan terbaik, aman, dan tepat
-              waktu kepada seluruh pelanggan di seluruh Indonesia.
+              To be a leading transportation and logistics service company committed to providing the best, safe, and timely service to all customers throughout Indonesia.
             </p>
           </div>
 
@@ -51,12 +49,12 @@ export default function VisionMission() {
         >
           {/* Text */}
           <div className="md:w-1/2 space-y-4">
-            <h2 className="text-4xl font-bold text-[#0b3b5a]">Misi</h2>
+            <h2 className="text-4xl font-bold text-[#0b3b5a]">Mission</h2>
             <p className="text-gray-700 leading-relaxed text-lg">
-              1. Menyediakan layanan transportasi dan logistik yang efisien dan andal. <br />
-              2. Mengutamakan keselamatan dan kepuasan pelanggan. <br />
-              3. Mengembangkan sumber daya manusia yang profesional dan berintegritas. <br />
-              4. Menerapkan teknologi terkini untuk meningkatkan kinerja dan daya saing.
+              1. Providing efficient and reliable transportation and logistics services. <br />
+              2. Prioritizing customer safety and satisfaction. <br />
+              3. Developing professional and ethical human resources. <br />
+              4. Implementing the latest technology to improve performance and competitiveness.
             </p>
           </div>
 

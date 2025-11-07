@@ -5,9 +5,9 @@ const { fadeInUp, staggerContainer } = require("../styles/animation");
 
 export default function Services() {
   const services = [
-    { src: "/images/services-kapal.png", title: "Freight Forwarding (FCL & LCL)", desc: "Pengurusan pengapalan, dokumentasi, dan koordinasi pengiriman laut." },
-    { src: "/images/services-truck.png", title: "Trucking", desc: "Armada truk untuk pengiriman darat dan distribusi regional." },
-    { src: "/images/services_pom.png", title: "Fuel Industry Agents", desc: "Layanan khusus untuk industri bahan bakar di Kalimantan." },
+    { src: "/images/services-kapal.png", title: "Freight Forwarding (FCL & LCL)", desc: "Shipping management, documentation, and coordination of sea freight." },
+    { src: "/images/services-truck.png", title: "Trucking", desc: "A fleet of trucks for land transportation and regional distribution." },
+    { src: "/images/services_pom.png", title: "Fuel Industry Agents", desc: "Specialized services for the fuel industry in Kalimantan" },
   ];
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, amount: 0.25 });

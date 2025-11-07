@@ -39,7 +39,7 @@ export default function About() {
 
         <motion.div variants={fadeInUp} className="bg-gradient-to-b from-[#17a2b8]/10 to-[#0b3b5a]/5 p-4 rounded-lg">
           <h4 className="font-semibold mb-2">Our Promise</h4>
-          <p className="text-slate-600 text-sm">Memberikan solusi logistik yang praktis, aman, dan tepat waktu. Menjalin kemitraan jangka panjang melalui layanan yang dapat diandalkan.</p>
+          <p className="text-slate-600 text-sm">Providing practical, secure, and timely logistics solutions. Building long-term partnerships through reliable services.</p>
         </motion.div>
         </motion.div>
     </motion.section>

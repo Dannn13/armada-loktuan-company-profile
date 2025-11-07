@@ -23,8 +23,7 @@ export default function Hero() {
           Solusi Logistik Terintegrasi — Freight Forwarding &amp; Trucking
         </h1>
         <p className="text-slate-600 mb-6 leading-relaxed">
-          Berbasis di Bontang sejak 2019. Kami menyediakan layanan forwarding, trucking, dan solusi logistik multimoda
-          yang aman dan tepat waktu untuk klien korporat di Kalimantan dan sekitarnya.
+          Based in Bontang since 2019. We provide safe and timely forwarding, trucking, and multimodal logistics solutions for corporate clients in Kalimantan and surrounding areas..
         </p>
         <div className="flex gap-3">
           <a href="#contact" className="bg-[#17a2b8] text-white px-4 py-2 rounded-md font-semibold">

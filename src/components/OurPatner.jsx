@@ -16,7 +16,7 @@ export default function OurPartner() {
       <div className="max-w-6xl mx-auto px-6 text-center space-y-8">
         {/* <h2 className="text-4xl font-bold text-[#0b3b5a]">Our Partner</h2> */}
         <p className="text-gray-600">
-          <b>Kami bekerja sama dengan berbagai mitra strategis untuk memberikan layanan terbaik.</b>
+          <b>We work with various strategic partners to provide the best service.</b>
         </p>
 
         <div className="relative w-full h-56 sm:h-72 md:h-96 lg:h-[550px]">
